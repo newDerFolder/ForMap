@@ -12,13 +12,13 @@ config_version=5
 
 config/name="ForMap"
 run/main_scene="uid://dgxmuvjof1kvw"
-config/features=PackedStringArray("4.7", "GL Compatibility")
+config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
 
 ForMapService="*uid://rfu7u7uxtci8"
-ForMap="*uid://dn6oa0k70pa0g"
+ForMap="*res://addons/for_map/ForMapScene.tscn"
 
 [editor_plugins]
 
